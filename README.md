@@ -158,16 +158,21 @@ The following visualizations were created:
 
 ## 📁 Project Structure
 
+
 ```
 PRODIGY_DS_04/
 │
-├── Twitter_Sentiment_Analysis.ipynb
-├── twitter_training.csv
+├── data/
+│   └── twitter_training.csv
+│
+├── images/
+│
+├── notebook/
+│   └── PRODIGY_DS_04.ipynb
+│
 ├── README.md
 ├── requirements.txt
-├── LICENSE
-├── .gitignore
-└── images/
+└── .gitignore
 ```
 
 ---
@@ -177,7 +182,7 @@ PRODIGY_DS_04/
 1. Clone the repository.
 
 ```
-git clone https://github.com/your-username/PRODIGY_DS_04.git
+git clone https://github.com/snehaajangir-oss/PRODIGY_DS_04.git
 ```
 
 2. Install the required libraries.
@@ -187,8 +192,10 @@ pip install -r requirements.txt
 ```
 
 3. Open the notebook in Jupyter Notebook or Google Colab.
-
-4. Run all cells sequentially.
+   
+4. Make sure the dataset path matches your folder structure.
+   
+6. Run all cells sequentially.
 
 ---
 
