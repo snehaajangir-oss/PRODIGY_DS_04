@@ -170,9 +170,9 @@ PRODIGY_DS_04/
 ├── notebook/
 │   └── PRODIGY_DS_04.ipynb
 │
+├── .gitignore
 ├── README.md
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 ```
 
 ---
